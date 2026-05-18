@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html body {
+    line-height: 1.4;
+    font-weight: 300;
+    background-color:rgb(188, 223, 156);
+}
+.ine{
+   background-image: url(person-playing-3d-video-games-device.jpg);
+   min-height: 100vh;
+   background-position: center;
+   background-size: cover;
+    background-repeat: no-repeat;
+}
+.two{
+    color: rgb(0, 0, 0);
+    max-width: 900px;
+    margin: 0 auto;
+    padding-top: 64px;
+    padding-left: 16px;
+}
+.thre{
+    font-size: 76px;
+font-style: oblique;
+font-weight: 500;
+}
+.black{
+    background-color: black;
+    padding: 20px; 
+}
+.black h2{
+    font-size: 72px;
+    color: white;
+    text-align: center;
+    font-weight: 300;
+    font-style: oblique;
+}
+.black h2 span{
+    font-weight: 400;
+    font-size: 96px;
+}
+.WORK{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px,1fr));
+}
+.card{
+    max-width: 400px;
+    height: 200px;
+    border-radius: 4px;
+    
+    box-shadow: 3px 5px 5px rgb(53, 8, 8);
+    transition: 0.2s ease-in-out;
+}
+.card:hover{
+    transform: scale(1.04);
+     box-shadow: 3px 5px 5px rgb(53, 8, 8);
+    transition: 0.2s ease-in-out;
+}
+
+.muner{padding: 20px;
+    box-shadow:  3px 5px 5px rgb(53, 8, 8);;
+
+}
+.muner h3{
+    margin-bottom: 10px;
+}
+.last{
+    display: flex;
+}
+.contact{
+    background-color: brown;
+}
+.about{
+    background-color: rgb(52, 99, 52);
+}
+.contact,.about{
+    min-height: 300px;
+    padding: 32px;
+    color: aliceblue;
+}
+.about p,
+.contact p{
+    margin-bottom: 20px;
+}
+.about h2,
+.contact h2{
+    font-size: 64px;
+    font-weight: 300;
+}
+footer{
+    text-align: center;
+    background-color: black;
+    color: aliceblue;
+    text-transform: uppercase;
+    padding: 20px;
+    
